@@ -20,7 +20,7 @@ export default function Location() {
       <div className="mt-16 grid gap-x-10 gap-y-14 sm:grid-cols-2 lg:mt-20 lg:grid-cols-3">
         {/* Address */}
         <Reveal className="flex flex-col">
-          <p className="font-body text-[0.7rem] uppercase tracking-[0.28em] text-ash">Adres</p>
+          <p className="font-body text-sm uppercase tracking-[0.14em] text-ash">Adres</p>
           <address className="mt-6 not-italic font-display text-2xl leading-snug text-cream sm:text-[1.7rem]">
             {LOCATION.address.map((line) => (
               <span key={line} className="block">
@@ -29,7 +29,7 @@ export default function Location() {
             ))}
           </address>
           <div className="hairline mt-8 mb-6 max-w-[13rem]" />
-          <p className="font-body text-sm leading-relaxed text-cream/58">
+          <p className="font-body text-base leading-relaxed text-cream/80">
             <a href={LOCATION.phoneHref} className="transition-colors duration-200 hover:text-gold cursor-pointer">
               {LOCATION.phone}
             </a>
@@ -42,7 +42,7 @@ export default function Location() {
 
         {/* Hours */}
         <Reveal delay={0.08} className="flex flex-col">
-          <p className="font-body text-[0.7rem] uppercase tracking-[0.28em] text-ash">Saatler</p>
+          <p className="font-body text-sm uppercase tracking-[0.14em] text-ash">Saatler</p>
           <dl className="mt-6">
             {LOCATION.hours.map(({ days, time }) => (
               <div
@@ -58,8 +58,8 @@ export default function Location() {
 
         {/* The room */}
         <Reveal delay={0.16} className="flex flex-col">
-          <p className="font-body text-[0.7rem] uppercase tracking-[0.28em] text-ash">Salon</p>
-          <div className="mt-6 space-y-5 font-body leading-relaxed text-cream/58">
+          <p className="font-body text-sm uppercase tracking-[0.14em] text-ash">Salon</p>
+          <div className="mt-6 space-y-5 font-body text-base leading-relaxed text-cream/80">
             {LOCATION.room.map((p) => (
               <p key={p}>{p}</p>
             ))}

@@ -14,7 +14,7 @@ export default function Signature() {
         <div className="mb-16 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
           <SectionHeading kicker="İmza Etler" title="Közün başrolleri" italicWord="başrolleri" />
           <Reveal delay={0.15}>
-            <p className="max-w-sm text-balance text-cream/58">
+            <p className="max-w-sm text-balance text-lg text-cream/80">
               Üç kesim, üç karakter. Her biri farklı bir dinlendirme ve ateş hikâyesi taşır.
             </p>
           </Reveal>
@@ -58,7 +58,7 @@ export default function Signature() {
                 <p className="mt-1 font-body text-xs uppercase tracking-[0.16em] text-ember/90">
                   {cut.weight}
                 </p>
-                <p className="mt-4 text-balance text-sm leading-relaxed text-cream/58">{cut.note}</p>
+                <p className="mt-4 text-balance text-base leading-relaxed text-cream/80">{cut.note}</p>
               </div>
             </motion.article>
           ))}

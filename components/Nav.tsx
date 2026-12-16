@@ -57,14 +57,9 @@ export default function Nav() {
         <a
           href="#top"
           className="group flex items-baseline gap-[0.65em] font-display text-[0.95rem] uppercase text-gold/90 transition-colors duration-300 hover:text-gold sm:text-base"
-          aria-label="KÖZ & Kömür — ana sayfa"
+          aria-label="KÖZ — ana sayfa"
         >
-          {/* The explicit spaces keep the text content readable as "KÖZ & Kömür"
-              rather than "KÖZ&Kömür"; whitespace-only nodes between flex items
-              are not rendered, so the gap-driven layout is untouched. */}
-          <span className="tracking-[0.34em]">KÖZ</span>{' '}
-          <span className="translate-y-[-0.15em] text-gold/40">&amp;</span>{' '}
-          <span className="tracking-[0.34em]">Kömür</span>
+          <span className="tracking-[0.18em]">KÖZ</span>
         </a>
 
         {/* Desktop links */}
@@ -73,7 +68,7 @@ export default function Nav() {
             <li key={l.href}>
               <a
                 href={l.href}
-                className="group relative font-body text-[0.7rem] uppercase tracking-[0.22em] text-cream/58 transition-colors duration-300 hover:text-cream"
+                className="group relative font-body text-xs uppercase tracking-[0.14em] text-cream/75 transition-colors duration-300 hover:text-cream"
               >
                 {l.label}
                 <span className="absolute -bottom-1.5 left-0 h-px w-full origin-left scale-x-100 bg-gold/25 transition-colors duration-300 group-hover:bg-gold" />

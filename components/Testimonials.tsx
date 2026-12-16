@@ -45,19 +45,12 @@ export default function Testimonials() {
               </blockquote>
               <figcaption className="mt-7 border-t border-gold/[0.08] pt-5">
                 <p className="font-body font-semibold text-cream">{t.name}</p>
-                <p className="font-body text-xs uppercase tracking-[0.14em] text-ash">{t.role}</p>
+                <p className="font-body text-sm uppercase tracking-[0.1em] text-ash">{t.role}</p>
               </figcaption>
             </motion.figure>
           ))}
         </motion.div>
 
-        <Reveal delay={0.1} className="mt-14 flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-ash">
-          <span className="font-body text-xs uppercase tracking-[0.24em]">Michelin Rehberi’nde önerilen</span>
-          <span className="h-3 w-px bg-gold/25" />
-          <span className="font-body text-xs uppercase tracking-[0.24em]">Time Out Istanbul · 2024</span>
-          <span className="h-3 w-px bg-gold/25" />
-          <span className="font-body text-xs uppercase tracking-[0.24em]">Gault&Millau · 3 Toque</span>
-        </Reveal>
       </div>
     </section>
   );

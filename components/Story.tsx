@@ -138,7 +138,7 @@ export default function Story() {
           />
 
           <Reveal delay={0.22}>
-            <p className="max-w-xl leading-[1.9] text-cream/55 transition-colors duration-700 ease-luxe group-hover/story:text-cream/70">
+            <p className="max-w-xl text-lg leading-[1.8] text-cream/80 transition-colors duration-700 ease-luxe group-hover/story:text-cream">
               {STORY.bodyBefore}
               <span className="relative inline-block cursor-default text-gold-light/85 transition-colors duration-500 ease-luxe after:absolute after:inset-x-0 after:-bottom-px after:h-px after:origin-right after:scale-x-0 after:bg-gold-light/50 after:transition-transform after:duration-500 after:ease-luxe after:content-[''] hover:text-gold-light hover:after:origin-left hover:after:scale-x-100">
                 {STORY.bodyName}
@@ -152,7 +152,7 @@ export default function Story() {
               <p className="text-gilt-sweep w-fit font-display text-2xl font-light italic leading-snug sm:text-[2rem]">
                 {STORY.quote}
               </p>
-              <footer className="mt-4 font-body text-[0.65rem] uppercase tracking-[0.24em] text-ash/70 transition-colors duration-700 ease-luxe group-hover/story:text-ash">
+              <footer className="mt-4 font-body text-sm uppercase tracking-[0.12em] text-ash transition-colors duration-700 ease-luxe group-hover/story:text-ash">
                 {STORY.attribution}
               </footer>
             </blockquote>

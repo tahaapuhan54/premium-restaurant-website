@@ -30,7 +30,7 @@ export default function Footer() {
             <a href="#top" className="font-display text-3xl font-extrabold tracking-[0.12em] text-cream cursor-pointer">
               KÖ<span className="text-gilt">Z</span>
             </a>
-            <p className="mt-4 max-w-xs text-balance leading-relaxed text-ash">
+            <p className="mt-4 max-w-xs text-balance text-base leading-relaxed text-ash">
               Istanbul Chophouse. 2019’dan bu yana Karaköy’de, ateşe ve tek bir kesime adanmış bir sofra.
             </p>
             <div className="mt-6 flex gap-3">
@@ -60,7 +60,7 @@ export default function Footer() {
                 ['Rezervasyon', '#reserve'],
               ].map(([l, h]) => (
                 <li key={h}>
-                  <a href={h} className="text-cream/58 transition-colors duration-200 hover:text-cream cursor-pointer">
+                  <a href={h} className="text-base text-cream/78 transition-colors duration-200 hover:text-cream cursor-pointer">
                     {l}
                   </a>
                 </li>
@@ -70,7 +70,7 @@ export default function Footer() {
 
           <Reveal delay={0.12}>
             <p className="font-body text-xs uppercase tracking-[0.22em] text-gold">İletişim</p>
-            <ul className="mt-5 space-y-3 text-cream/58">
+            <ul className="mt-5 space-y-3 text-base text-cream/80">
               <li>Kemankeş Cad. No 41<br />Karaköy · İstanbul</li>
               <li><a href="tel:+902122440000" className="hover:text-cream cursor-pointer">+90 212 244 00 00</a></li>
               <li><a href="mailto:rezervasyon@koz.istanbul" className="hover:text-cream cursor-pointer">rezervasyon@koz.istanbul</a></li>
@@ -84,6 +84,9 @@ export default function Footer() {
             18 yaş üzeri · Sorumlu içki tüketimi · Ateşin Sanatı
           </p>
         </div>
+        <p className="mt-5 text-center font-body text-sm text-ash sm:text-left">
+          Bu sayfa tanıtım amaçlı bir demo çalışmasıdır. İletişim ve rezervasyon bilgileri örnektir.
+        </p>
       </div>
     </footer>
   );

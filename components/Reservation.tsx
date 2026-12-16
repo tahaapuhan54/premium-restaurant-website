@@ -3,7 +3,7 @@ import Reveal from './Reveal';
 
 export default function Reservation() {
   return (
-    <section id="reserve" className="relative overflow-hidden py-32 text-center lg:py-44">
+    <section id="reserve" className="relative overflow-hidden py-24 text-center lg:py-32">
       {/* Warm oxblood glow behind the type */}
       <div
         aria-hidden
@@ -31,14 +31,23 @@ export default function Reservation() {
         </Reveal>
 
         <Reveal delay={0.24}>
-          <a href="tel:+902122440000" className="btn-ember mt-10 cursor-pointer">
-            Telefonla Ayırt
-            <span aria-hidden>↗</span>
-          </a>
+          <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">
+            <a href="tel:+902122440000" className="btn-ember cursor-pointer">
+              Telefonla Ayırt
+            </a>
+            <a
+              href="https://wa.me/902122440000?text=Merhaba%2C%20rezervasyon%20yapt%C4%B1rmak%20istiyorum."
+              target="_blank"
+              rel="noreferrer"
+              className="btn-ember cursor-pointer"
+            >
+              WhatsApp’tan Yaz
+            </a>
+          </div>
         </Reveal>
 
         <Reveal delay={0.32}>
-          <p className="mt-10 font-body text-[0.7rem] uppercase tracking-[0.2em] text-ash/70">
+          <p className="mt-10 font-body text-sm text-ash">
             Yer olduğunda barda rezervasyonsuz ağırlarız.
           </p>
         </Reveal>

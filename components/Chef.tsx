@@ -29,7 +29,7 @@ export default function Chef() {
           </div>
           <p className="absolute bottom-5 left-5 font-display text-2xl italic text-cream">
             Emre Solak
-            <span className="mt-1 block font-body text-[0.65rem] uppercase tracking-[0.24em] text-gold not-italic">
+            <span className="mt-1 block font-body text-sm uppercase tracking-[0.14em] text-gold-light not-italic">
               Baş Şef & Ateş Ustası
             </span>
           </p>
@@ -49,7 +49,7 @@ export default function Chef() {
           </Reveal>
 
           <Reveal delay={0.18}>
-            <p className="mt-8 max-w-xl text-balance leading-relaxed text-cream/58">
+            <p className="mt-8 max-w-xl text-balance text-lg leading-relaxed text-cream/80">
               Emre, Gaziantep’in ocak kültüründen İstanbul’un fine-dining mutfaklarına uzanan
               yirmi yıllık bir yolun ardından KÖZ’ü kurdu. Her akşam ocağın başında durur;
               menüyü değil, o günün etini ve ateşin ruh hâlini takip eder.

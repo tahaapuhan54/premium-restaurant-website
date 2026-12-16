@@ -21,8 +21,8 @@ const IMAGES = [
     alt: 'Kırmızı şarap kadehi ve mum ışığı',
   },
   {
-    src: 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1000&q=80',
-    alt: 'Sofraya gelen közlenmiş et tabağı',
+    src: 'https://images.unsplash.com/photo-1546964124-0cce460f38ef?auto=format&fit=crop&w=1000&q=80',
+    alt: 'Köz ateşinde pişmiş et tabağı',
   },
   {
     src: 'https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=1000&q=80',
@@ -35,11 +35,11 @@ const LOOP = [...IMAGES, ...IMAGES];
 
 export default function Gallery() {
   return (
-    <section className="relative overflow-hidden py-24 lg:py-28">
-      <Reveal className="mx-auto mb-12 max-w-container px-5 sm:px-8">
+    <section className="relative overflow-hidden py-12 lg:py-16">
+      <Reveal className="mx-auto mb-6 max-w-container px-5 sm:px-8">
         <div className="flex items-center justify-between">
           <span className="eyebrow">Atmosfer</span>
-          <span className="font-body text-xs uppercase tracking-[0.28em] text-ash">
+          <span className="font-body text-sm uppercase tracking-[0.14em] text-ash">
             Karaköy · Boğaz
           </span>
         </div>
@@ -59,7 +59,7 @@ export default function Gallery() {
           {LOOP.map((img, i) => (
             <div
               key={i}
-              className="relative h-64 w-[22rem] shrink-0 overflow-hidden rounded-[3px] border border-gold/10 sm:h-80 sm:w-[28rem]"
+              className="relative h-56 w-[22rem] shrink-0 overflow-hidden rounded-[3px] border border-gold/10 sm:h-72 sm:w-[28rem]"
             >
               <Image
                 src={img.src}

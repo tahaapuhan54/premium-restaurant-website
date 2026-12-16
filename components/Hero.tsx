@@ -35,27 +35,22 @@ export default function Hero() {
           </p>
 
           {/* Masked, staggered wordmark reveal */}
-          <h1 className="font-display font-medium uppercase leading-[0.88] tracking-[0.07em] text-cream">
+          <h1 className="font-display font-medium uppercase leading-[0.88] tracking-[0.035em] text-cream">
             <span className="block overflow-hidden">
-              <span className="block text-[17vw] animate-introRise [animation-delay:0.12s] sm:text-[14vw] lg:text-[11.5rem]">
+              <span className="block text-[22vw] animate-introRise [animation-delay:0.12s] sm:text-[18vw] lg:text-[14rem]">
                 KÖZ
-              </span>
-            </span>
-            <span className="mt-1 block overflow-hidden">
-              <span className="block text-[17vw] animate-introRise [animation-delay:0.26s] sm:text-[14vw] lg:text-[11.5rem]">
-                <span className="italic font-normal normal-case text-gilt">&amp;</span> KÖMÜR
               </span>
             </span>
           </h1>
 
           {/* Italic-serif tagline */}
           <span className="mt-6 block overflow-hidden">
-            <span className="block font-display text-xl italic text-cream/70 animate-introRise [animation-delay:0.4s] sm:text-2xl">
+            <span className="block font-display text-xl italic text-cream/85 animate-introRise [animation-delay:0.4s] sm:text-2xl">
               Istanbul Chophouse.
             </span>
           </span>
 
-          <p className="mt-8 max-w-xl text-balance text-base leading-relaxed text-cream/60 animate-introFade [animation-delay:0.5s] sm:text-lg">
+          <p className="mt-8 max-w-xl text-balance text-lg leading-relaxed text-cream/80 animate-introFade [animation-delay:0.5s] sm:text-xl">
             45 gün dinlendirilmiş Anadolu eti ve wagyu, canlı köz üzerinde mühürlenir —
             Boğaz’ın üzerinde, ateşe adanmış bir sofrada.
           </p>
@@ -73,7 +68,7 @@ export default function Hero() {
         {/* Scroll cue */}
         <div className="absolute bottom-7 left-1/2 z-10 -translate-x-1/2 animate-introIn [animation-delay:0.9s]">
           <div className="flex flex-col items-center gap-2 text-ash">
-            <span className="font-body text-[0.6rem] uppercase tracking-[0.4em]">Kaydır</span>
+            <span className="font-body text-xs uppercase tracking-[0.2em] text-cream/80">Kaydır</span>
             <span className="relative flex h-9 w-5 justify-center rounded-full border border-gold/30">
               <span className="mt-1.5 block h-1.5 w-1.5 rounded-full bg-ember animate-scrollCue" />
             </span>

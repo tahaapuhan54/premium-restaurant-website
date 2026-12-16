@@ -17,7 +17,7 @@ export default function Menu() {
           italicWord="sofraya"
         />
         <Reveal delay={0.12}>
-          <p className="mt-6 max-w-lg text-balance text-cream/58">
+          <p className="mt-6 max-w-lg text-balance text-lg text-cream/80">
             Mevsime ve dinlendirme odasına göre değişir. Fiyatlar Türk Lirası (₺) cinsindendir.
           </p>
         </Reveal>
@@ -29,7 +29,7 @@ export default function Menu() {
             <Reveal>
               <div className="flex items-baseline gap-4">
                 <h3 className="font-display text-3xl italic text-cream">{cat.title}</h3>
-                <span className="font-body text-[0.65rem] uppercase tracking-[0.28em] text-ember/80">
+                <span className="font-body text-sm uppercase tracking-[0.14em] text-ember">
                   {cat.kicker}
                 </span>
               </div>

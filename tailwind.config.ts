@@ -32,7 +32,7 @@ const config: Config = {
         // Aged-beef oxblood, used sparingly for depth.
         oxblood: '#6E1F17',
         cream: '#F3EBDD',
-        ash: '#A89A86',
+        ash: '#C5B9A8',
       },
       fontFamily: {
         display: ['var(--font-display)', 'serif'],
