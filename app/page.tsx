@@ -10,6 +10,7 @@ import Testimonials from '@/components/Testimonials';
 import Reservation from '@/components/Reservation';
 import Location from '@/components/Location';
 import Footer from '@/components/Footer';
+import StickyReserve from '@/components/StickyReserve';
 
 export default function Home() {
   return (
@@ -28,6 +29,7 @@ export default function Home() {
         <Location />
       </main>
       <Footer />
+      <StickyReserve />
     </>
   );
 }

@@ -51,6 +51,8 @@ const config: Config = {
       spacing: {
         // Diameter of the cursor light's outer halo (centred with -ml-56/-mt-56).
         112: '28rem',
+        // iOS home-indicator inset — resolves to 0 everywhere it does not apply.
+        safe: 'env(safe-area-inset-bottom)',
       },
       height: {
         // Hero wrapper: the sticky viewport plus the scroll length that scrubs it.
