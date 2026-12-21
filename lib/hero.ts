@@ -50,12 +50,12 @@ export interface HeroQuality {
   concurrency: number;
 }
 
-/** Desktop with headroom: every still, near-native resolution. */
+/** Desktop with headroom: every still, decoded at the stills' native width. */
 const CINEMATIC: HeroQuality = {
   stride: 1,
-  decodeWidth: 1152,
+  decodeWidth: HERO_FRAME_WIDTH,
   keyframeStride: 8,
-  keyframeWidth: 448,
+  keyframeWidth: 640,
   windowRadius: 18,
   maxResident: 40,
   concurrency: 8,
@@ -64,9 +64,9 @@ const CINEMATIC: HeroQuality = {
 /** Smaller laptops and older CPUs: half the stills, still fluid. */
 const BALANCED: HeroQuality = {
   stride: 2,
-  decodeWidth: 960,
+  decodeWidth: HERO_FRAME_WIDTH,
   keyframeStride: 6,
-  keyframeWidth: 400,
+  keyframeWidth: 560,
   windowRadius: 14,
   maxResident: 28,
   concurrency: 6,
@@ -75,9 +75,9 @@ const BALANCED: HeroQuality = {
 /** Phones and tablets: a third of the stills, tight memory budget. */
 const LEAN: HeroQuality = {
   stride: 3,
-  decodeWidth: 720,
+  decodeWidth: 960,
   keyframeStride: 5,
-  keyframeWidth: 360,
+  keyframeWidth: 480,
   windowRadius: 10,
   maxResident: 20,
   concurrency: 4,

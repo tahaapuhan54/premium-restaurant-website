@@ -32,8 +32,16 @@ import {
 const REVEAL_SPRING = { stiffness: 110, damping: 32, mass: 0.4, restDelta: 0.0005 } as const;
 /** Retina sharpness without the fill cost. */
 const MAX_DPR = 2;
-/** The stills are 1280 wide; a backing store past this only burns fill rate. */
-const MAX_CANVAS_WIDTH = 1600;
+/**
+ * Ceiling on the canvas backing store, in px.
+ *
+ * The frame layer is transform-scaled (1.7 -> 1.08) on top of its CSS size, so the
+ * stills are already magnified past the viewport. A backing store narrower than the
+ * viewport added a second upscale underneath that zoom — the stills were resampled
+ * on decode, again into the canvas, and again by the transform. This keeps the
+ * backing store at viewport x DPR so there is exactly one resample.
+ */
+const MAX_CANVAS_WIDTH = 2560;
 
 interface SmoothScrollHeroProps {
   /** Ordered frame URLs; the wheel position picks exactly one of them. */
@@ -236,6 +244,9 @@ function HeroPoster({ src, retired = false }: { src: string; retired?: boolean }
       fill
       priority
       sizes="100vw"
+      // The stills are already lossy WebP; the optimiser's default (75) re-encodes
+      // them a second time and mottles the smoke gradients this hero is made of.
+      quality={95}
       aria-hidden
       // Only steps aside once the canvas above has finished fading in — dropping
       // both at once would show the background through the crossfade.
