@@ -5,27 +5,27 @@ import Reveal from './Reveal';
 
 const IMAGES = [
   {
-    src: 'https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=1000&q=80',
+    src: 'https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=800&q=65',
     alt: 'Közün üzerinde mühürlenen kalın kesim et',
   },
   {
-    src: 'https://images.unsplash.com/photo-1514516345957-556ca7d90a29?auto=format&fit=crop&w=1000&q=80',
+    src: 'https://images.unsplash.com/photo-1514516345957-556ca7d90a29?auto=format&fit=crop&w=800&q=65',
     alt: 'Loş ışıkta hazırlanan servis tabağı',
   },
   {
-    src: 'https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=1000&q=80',
+    src: 'https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=800&q=65',
     alt: 'Dilimlenmiş dry-aged biftek, deniz tuzu ile',
   },
   {
-    src: 'https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?auto=format&fit=crop&w=1000&q=80',
+    src: 'https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?auto=format&fit=crop&w=800&q=65',
     alt: 'Kırmızı şarap kadehi ve mum ışığı',
   },
   {
-    src: 'https://images.unsplash.com/photo-1546964124-0cce460f38ef?auto=format&fit=crop&w=1000&q=80',
+    src: 'https://images.unsplash.com/photo-1546964124-0cce460f38ef?auto=format&fit=crop&w=800&q=65',
     alt: 'Köz ateşinde pişmiş et tabağı',
   },
   {
-    src: 'https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=1000&q=80',
+    src: 'https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=800&q=65',
     alt: 'Restoranın sıcak, atmosferik iç mekânı',
   },
 ];

@@ -7,7 +7,7 @@ export const SIGNATURE = [
     aged: '40 gün',
     price: '4.800',
     note: 'Kemikli, kalın kesim. Sofrada dilimlenir, közün üzerinde son kez selamlanır.',
-    img: 'https://images.unsplash.com/photo-1615937691194-97dbd3f3dc29?auto=format&fit=crop&w=1200&q=80',
+    img: 'https://images.unsplash.com/photo-1615937691194-97dbd3f3dc29?auto=format&fit=crop&w=800&q=65',
   },
   {
     name: 'Dry-Aged Bonfile',
@@ -15,7 +15,7 @@ export const SIGNATURE = [
     aged: '45 gün',
     price: '2.450',
     note: 'Kuru dinlendirmenin en saf hâli — yağsız, yoğun, sade tuz ve köz.',
-    img: 'https://images.unsplash.com/photo-1546964124-0cce460f38ef?auto=format&fit=crop&w=1200&q=80',
+    img: 'https://images.unsplash.com/photo-1546964124-0cce460f38ef?auto=format&fit=crop&w=800&q=65',
   },
   {
     name: 'Boğaz Wagyu',
@@ -23,7 +23,7 @@ export const SIGNATURE = [
     aged: 'Taze',
     price: '3.900',
     note: 'İthal A5 wagyu, közün yalnızca bir nefesiyle. Erimeye yakın.',
-    img: 'https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=1200&q=80',
+    img: 'https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=800&q=65',
   },
 ];
 

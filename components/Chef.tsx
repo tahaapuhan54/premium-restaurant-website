@@ -18,7 +18,7 @@ export default function Chef() {
         <Reveal className="relative mx-auto w-full max-w-md">
           <div className="relative aspect-[4/5] overflow-hidden rounded-[2px]">
             <Image
-              src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=1000&q=80"
+              src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=800&q=65"
               alt="KÖZ’ün baş şefi Emre Solak, ocakbaşında"
               fill
               sizes="(max-width: 1024px) 100vw, 40vw"

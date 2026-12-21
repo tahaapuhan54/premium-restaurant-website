@@ -28,7 +28,7 @@ export default function Hero() {
 
         {/* Content */}
         <div className="relative z-10 mx-auto flex h-full max-w-container flex-col items-center justify-center px-5 text-center">
-          <p className="eyebrow mb-7 before:hidden animate-introFade [animation-delay:0.05s]">
+          <p className="eyebrow mb-7 hidden before:hidden animate-introFade [animation-delay:0.05s] sm:inline-flex">
             <span className="h-px w-10 bg-gold/60" />
             Karaköy · Est. 2019 · Ateşin Sanatı
             <span className="h-px w-10 bg-gold/60" />
@@ -44,29 +44,29 @@ export default function Hero() {
           </h1>
 
           {/* Italic-serif tagline */}
-          <span className="mt-6 block overflow-hidden">
+          <span className="mt-6 hidden overflow-hidden sm:block">
             <span className="block font-display text-xl italic text-cream/85 animate-introRise [animation-delay:0.4s] sm:text-2xl">
               Istanbul Chophouse.
             </span>
           </span>
 
-          <p className="mt-8 max-w-xl text-balance text-lg leading-relaxed text-cream/80 animate-introFade [animation-delay:0.5s] sm:text-xl">
+          <p className="mt-8 hidden max-w-xl text-balance text-lg leading-relaxed text-cream/80 animate-introFade [animation-delay:0.5s] sm:block sm:text-xl">
             45 gün dinlendirilmiş Anadolu eti ve wagyu, canlı köz üzerinde mühürlenir —
             Boğaz’ın üzerinde, ateşe adanmış bir sofrada.
           </p>
 
-          <div className="mt-10 flex flex-col items-center gap-4 animate-introFade [animation-delay:0.62s] sm:flex-row">
-            <a href="#reserve" className="btn-ember cursor-pointer">
+          <div className="mt-8 flex w-full flex-col items-center gap-4 animate-introFade [animation-delay:0.62s] sm:mt-10 sm:flex-row sm:justify-center">
+            <a href="#reserve" className="btn-ember min-h-12 w-full max-w-xs cursor-pointer sm:w-auto">
               Masa Ayırt
             </a>
-            <a href="#menu" className="btn-ghost cursor-pointer">
+            <a href="#menu" className="btn-ghost hidden cursor-pointer sm:inline-flex">
               Menüyü Keşfet
             </a>
           </div>
         </div>
 
         {/* Scroll cue */}
-        <div className="absolute bottom-7 left-1/2 z-10 -translate-x-1/2 animate-introIn [animation-delay:0.9s]">
+        <div className="absolute bottom-7 left-1/2 z-10 hidden -translate-x-1/2 animate-introIn [animation-delay:0.9s] sm:block">
           <div className="flex flex-col items-center gap-2 text-ash">
             <span className="font-body text-xs uppercase tracking-[0.2em] text-cream/80">Kaydır</span>
             <span className="relative flex h-9 w-5 justify-center rounded-full border border-gold/30">

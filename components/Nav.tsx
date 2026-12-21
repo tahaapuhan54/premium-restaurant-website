@@ -90,7 +90,7 @@ export default function Nav() {
             onClick={() => setOpen((v) => !v)}
             aria-label={open ? 'Menüyü kapat' : 'Menüyü aç'}
             aria-expanded={open}
-            className="relative z-50 flex h-11 w-11 items-center justify-center rounded-full border border-gold/20 text-cream lg:hidden cursor-pointer"
+            className="relative z-50 flex h-12 w-12 items-center justify-center rounded-full border border-gold/20 text-cream lg:hidden cursor-pointer"
           >
             <span className="sr-only">Menü</span>
             <div className="flex flex-col gap-[5px]">
@@ -139,7 +139,7 @@ export default function Nav() {
                   <a
                     href={l.href}
                     onClick={() => setOpen(false)}
-                    className="font-display text-3xl italic text-cream/75"
+                    className="flex min-h-12 items-center font-display text-3xl italic text-cream/75"
                   >
                     {l.label}
                   </a>

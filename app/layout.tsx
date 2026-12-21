@@ -25,10 +25,11 @@ const body = Manrope({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://koz-istanbul.example'),
-  title: 'KÖZ — Istanbul Chophouse | Ateşin Sanatı',
+  metadataBase: new URL('https://koz.istanbul'),
+  title: 'KÖZ İstanbul | Karaköy Steakhouse',
   description:
-    'KÖZ is a fire-first chophouse in Karaköy, Istanbul. Dry-aged Anatolian beef and Wagyu cooked over live coals, served above the Bosphorus.',
+    'Karaköy, İstanbul’da canlı közde hazırlanan dinlendirilmiş Anadolu etleri ve Wagyu. KÖZ Istanbul Chophouse’ta masanızı ayırtın.',
+  alternates: { canonical: '/' },
   keywords: [
     'steakhouse Istanbul',
     'dry-aged steak',
@@ -38,12 +39,16 @@ export const metadata: Metadata = {
     'fine dining Bosphorus',
   ],
   openGraph: {
-    title: 'KÖZ — Istanbul Chophouse',
+    title: 'KÖZ İstanbul | Karaköy Steakhouse',
     description:
-      'Dry-aged beef over live coals, above the Bosphorus. Karaköy, Istanbul.',
+      'Karaköy’de canlı közde hazırlanan dinlendirilmiş etler ve Wagyu. Masanızı ayırtın.',
     type: 'website',
     locale: 'tr_TR',
+    siteName: 'KÖZ Istanbul Chophouse',
+    url: 'https://koz.istanbul',
+    images: [{ url: '/assets/smoke-frames/frame-0001.webp', width: 1280, height: 720, alt: 'KÖZ Istanbul Chophouse, Karaköy' }],
   },
+  twitter: { card: 'summary_large_image', title: 'KÖZ İstanbul | Karaköy Steakhouse', description: 'Karaköy’de canlı közde hazırlanan dinlendirilmiş etler ve Wagyu.', images: ['/assets/smoke-frames/frame-0001.webp'] },
 };
 
 export const viewport: Viewport = {
@@ -57,6 +62,30 @@ export default function RootLayout({
 }: {
   children: React.ReactNode;
 }) {
+  const localBusiness = {
+    '@context': 'https://schema.org',
+    '@type': 'Restaurant',
+    name: 'KÖZ Istanbul Chophouse',
+    url: 'https://koz.istanbul',
+    image: 'https://koz.istanbul/assets/smoke-frames/frame-0001.webp',
+    telephone: '+90 212 244 00 00',
+    email: 'rezervasyon@koz.istanbul',
+    servesCuisine: ['Steakhouse', 'Türk Mutfağı'],
+    priceRange: '₺₺₺',
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress: 'Kemankeş Cad. No 41, Kemankeş Karamustafa Paşa Mah.',
+      addressLocality: 'Beyoğlu',
+      addressRegion: 'İstanbul',
+      addressCountry: 'TR',
+    },
+    openingHoursSpecification: [
+      { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday'], opens: '18:00', closes: '00:00' },
+      { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Friday', 'Saturday'], opens: '17:30', closes: '01:00' },
+      { '@type': 'OpeningHoursSpecification', dayOfWeek: 'Sunday', opens: '17:30', closes: '23:30' },
+    ],
+  };
+
   return (
     <html lang="tr" className={`${display.variable} ${body.variable}`}>
       {/* Browser extensions (ColorZilla, Grammarly and friends) tag <body> with
@@ -65,6 +94,7 @@ export default function RootLayout({
           only — it does not extend into the tree, so real hydration bugs in
           components still surface. */}
       <body className="overflow-x-hidden antialiased" suppressHydrationWarning>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusiness) }} />
         {children}
       </body>
     </html>

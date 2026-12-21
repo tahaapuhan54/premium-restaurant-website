@@ -1,3 +1,5 @@
+'use client';
+
 import Embers from './Embers';
 import Reveal from './Reveal';
 
@@ -30,20 +32,8 @@ export default function Reservation() {
           </p>
         </Reveal>
 
-        <Reveal delay={0.24}>
-          <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">
-            <a href="tel:+902122440000" className="btn-ember cursor-pointer">
-              Telefonla Ayırt
-            </a>
-            <a
-              href="https://wa.me/902122440000?text=Merhaba%2C%20rezervasyon%20yapt%C4%B1rmak%20istiyorum."
-              target="_blank"
-              rel="noreferrer"
-              className="btn-ember cursor-pointer"
-            >
-              WhatsApp’tan Yaz
-            </a>
-          </div>
+        <Reveal delay={0.24} className="mt-10">
+          <a href="https://wa.me/902122440000" target="_blank" rel="noopener noreferrer" className="btn-ember inline-flex min-h-12 items-center justify-center px-8">WhatsApp rezervasyonu</a>
         </Reveal>
 
         <Reveal delay={0.32}>
